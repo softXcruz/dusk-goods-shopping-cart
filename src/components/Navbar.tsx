@@ -1,6 +1,5 @@
 // Import libraries
 import type { CartItem } from "@/types";
-import MobileNav from "./MovileNavbar";
 import NavMenu from "./NavMenu";
 import UserActions from "./UserActions";
 import type { CartAction } from "@/reducers/cart-reducer";
@@ -37,15 +36,14 @@ export default function Navbar({ cart, dispatchCart, onCheckout }: NavbarProps) 
         <NavMenu/>
 
         <div className="flex items-center gap-2">
+          
+
           {/* User actions */}
           <UserActions 
             cart={cart}
             dispatchCart={dispatchCart}
             onCheckout={onCheckout}
           />
-
-          {/* Mobile navbar */}
-          <MobileNav />
         </div>
       </div>
     </nav>

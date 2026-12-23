@@ -38,7 +38,7 @@ export default function CartSheet({ cart, dispatchCart, onCheckout }: CartSheetP
                         className="relative cursor-pointer"
                     >
                         <ShoppingBag className="h-5 w-5" />
-                        <span className="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-foreground text-[10px] font-bold text-background">
+                        <span className="absolute top-0 right-0 flex h-4 w-4 items-center justify-center rounded-full bg-foreground text-[10px] font-bold text-background">
                             {totalItems}
                         </span>
                     </Button>

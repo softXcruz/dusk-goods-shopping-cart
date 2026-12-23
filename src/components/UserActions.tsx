@@ -8,6 +8,7 @@ import CartSheet from "./CartSheet";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuGroup, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuShortcut, DropdownMenuTrigger } from "./ui/dropdown-menu";
 import { Avatar, AvatarFallback, AvatarImage } from "./ui/avatar";
 import { Badge } from "./ui/badge";
+import MobileNav from "./MovileNavbar";
 
 // Define component props
 type UserActionsProps = {
@@ -26,14 +27,11 @@ export default function UserActions({ cart, dispatchCart, onCheckout }: UserActi
         setTheme(theme === 'dark' ? "light" : "dark");
     }
     return (
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5">
             {/* Search */}
-            <Button variant="ghost" size="icon" className="cursor-pointer" aria-label="Search">
+            <Button variant="ghost" size="icon" className="cursor-pointer hidden sm:inline-flex" aria-label="Search">
                 <Search className="h-5 w-5" />
             </Button>
-
-            {/* Cart */}
-            <CartSheet cart={cart} dispatchCart={dispatchCart} onCheckout={onCheckout}/>
 
             {/* Toggle Dark / Light Mode */}
             <Button
@@ -47,6 +45,13 @@ export default function UserActions({ cart, dispatchCart, onCheckout }: UserActi
                 <Moon className="absolute h-5 w-5 scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0" />
             </Button>
 
+
+            {/* Cart */}
+            <CartSheet cart={cart} dispatchCart={dispatchCart} onCheckout={onCheckout}/>
+
+            {/* Mobile navbar */}
+            <MobileNav />
+
             {/* Buttonn to view menu profile */}
             <DropdownMenu>
                 <DropdownMenuTrigger 
@@ -54,7 +59,7 @@ export default function UserActions({ cart, dispatchCart, onCheckout }: UserActi
                         <Button
                             variant="outline"
                             size="icon"
-                            className="size-9 cursor-pointer overflow-hidden rounded-full border border-border/60 p-0 transition-all hover:ring-2 hover:ring-ring/40 focus-visible:ring-2"
+                            className="size-8 cursor-pointer overflow-hidden rounded-full border border-border/60 p-0 transition-all hover:ring-2 hover:ring-ring/40 focus-visible:ring-2"
                         >
                             <img src="/img/img-profile.jpg" alt="profile" className="h-full w-full object-cover" />
                         </Button>
