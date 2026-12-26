@@ -40,26 +40,6 @@ This is a front-end demo. Products are local data and no real payment or order i
 - Simulates the payment, then empties the cart and shows a confirmation.
 - Light and dark themes, responsive layout.
  
-## Run it locally
- 
-You need Node.js `^20.19.0` or `>=22.12.0`.
- 
-```bash
-git clone https://github.com/softXcruz/dusk-goods-shopping-cart.git
-cd dusk-goods-shopping-cart
-npm install
-npm run dev
-```
- 
-Then open the URL that Vite prints (usually `http://localhost:5173`).
- 
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | Starts the development server |
-| `npm run build` | Type-checks and builds for production |
-| `npm run preview` | Serves the production build |
-| `npm run lint` | Runs ESLint |
- 
 ## Stack
  
 - React 19 and TypeScript
@@ -82,12 +62,6 @@ Then open the URL that Vite prints (usually `http://localhost:5173`).
  
 **One schema for validation and types.** The Zod schema validates the form, and `z.infer` creates the form's TypeScript type from the same definition.
  
-## Known limitations and next steps
- 
-- A corrupted cart in `localStorage` would break the app on load, because the saved JSON is parsed without validation.
-- Card number and CVC are only checked by length.
-- There are no automated tests yet.
-- The production bundle is over 500 kB and could be split.
  
 ## Credits
  
