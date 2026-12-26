@@ -17,11 +17,11 @@
   <img src="https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white" alt="Zod">
 </p>
 
-![Dusk Goods store view](/img/store.webp)
+![Dusk Goods store view](./public/img/store.webp)
  
 | Quick view | Cart | Checkout validation |
 | --- | --- | --- |
-| ![Product quick view](/img/quickview.webp) | ![Cart drawer](/img/cart.webp) | ![Checkout with validation errors](/img/checkout.webp) |
+| ![Product quick view](./public/img/quickview.webp) | ![Cart drawer](./public/img/cart.webp) | ![Checkout with validation errors](./public/img/checkout.webp) |
  
 ## About
  
