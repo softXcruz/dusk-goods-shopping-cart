@@ -16,10 +16,12 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white" alt="Zod">
 </p>
+
+![Dusk Goods store view](./img/store.png)
  
 | Quick view | Cart | Checkout validation |
 | --- | --- | --- |
-| ![Product quick view](./dusk-goods-main-macbook.webp) | ![Cart drawer](./docs/screenshots/cart.png) | ![Checkout with validation errors](./docs/screenshots/checkout.png) |
+| ![Product quick view](./img/quickview.webp) | ![Cart drawer](./img/cart.webp) | ![Checkout with validation errors](./img/checkout.webp) |
  
 ## About
  
